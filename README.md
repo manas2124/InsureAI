@@ -96,3 +96,6 @@ git push -u origin main
 - If build fails, run `mvn -v` and verify Java version is 19.
 - If app returns HTTP 500, check database driver, URL, username, password, and DB reachability.
 - Use Tomcat logs (`logs/catalina*.log`) for runtime errors.
+
+## License
+This project is licensed under the MIT License.
